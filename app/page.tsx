@@ -14,14 +14,14 @@ export default function HomePage() {
               <div className="bg-primary-500 p-2 rounded-xl">
                 <Sprout className="w-6 h-6 text-white" />
               </div>
-              <span className="font-display text-2xl font-bold text-forest-800">FarmDirect</span>
+              <span className="font-display text-2xl font-bold cursor-pointer text-forest-800">DEKA</span>
             </div>
             
             <div className="hidden md:flex items-center space-x-8">
-              <Link href="#how-it-works" className="text-forest-600 hover:text-forest-800 font-medium transition-colors">
+              <Link href="#how-it-works" className="text-forest-600 cursor-pointer hover:text-forest-800 font-medium transition-colors">
                 How It Works
               </Link>
-              <Link href="#about" className="text-forest-600 hover:text-forest-800 font-medium transition-colors">
+              <Link href="#about" className="text-forest-600 cursor-pointer hover:text-forest-800 font-medium transition-colors">
                 About
               </Link>
               <Link href="/farmers" className="text-forest-600 hover:text-forest-800 font-medium transition-colors">
@@ -30,10 +30,10 @@ export default function HomePage() {
             </div>
             
             <div className="flex items-center space-x-4">
-              <Link href="/login" className="text-forest-700 hover:text-forest-900 font-medium transition-colors">
+              <Link href="/login" className="text-forest-700 cursor-pointer hover:text-forest-900 font-medium transition-colors">
                 Sign In
               </Link>
-              <Link href="/signup" className="btn-primary">
+              <Link href="/signup" className="btn-primary cursor-pointer">
                 Join Now
               </Link>
             </div>
@@ -66,7 +66,7 @@ export default function HomePage() {
                 Shop Local Produce
                 <ChevronRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
-              <Link href="#how-it-works" className="btn-secondary inline-flex items-center justify-center text-lg">
+              <Link href="#how-it-works" className="btn-secondary inline-flex items-center cursor-pointer justify-center text-lg">
                 Explore How It Works
               </Link>
             </div>
@@ -249,7 +249,7 @@ export default function HomePage() {
           </div>
           
           <div className="border-t border-forest-700 pt-8 text-center text-forest-400">
-            <p>© 2024 FarmDirect Marketplace. All rights reserved. Keeping it local, keeping it fresh.</p>
+            <p>© 2026 DEKA. All rights reserved. Keeping it local, keeping it fresh.</p>
           </div>
         </div>
       </footer>
